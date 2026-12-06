@@ -1,6 +1,6 @@
 # lk_prisons
 
-![Latest Data](https://img.shields.io/badge/latest_data-2026--12--03-green)
+![Latest Data](https://img.shields.io/badge/latest_data-2026--12--06-green)
 ![Last Checked](https://img.shields.io/badge/last_checked-2026--12--06-purple)
 
 Daily statistical snapshots of Sri Lankan prisons.
@@ -9,32 +9,32 @@ Daily statistical snapshots of Sri Lankan prisons.
 
 Data is scraped from the daily snapshot published by the Sri Lanka Department of Prisons at [http://prisons.gov.lk/web/en/statistics-information-en/](http://prisons.gov.lk/web/en/statistics-information-en/). The snapshot is embedded on that page as a published Google Slides presentation.
 
-## Latest Data (2026-12-03)
+## Latest Data (2026-12-06)
 
 ```json
 {
-  "date_str": "2026-12-03",
-  "convicted_male": 11092,
-  "convicted_female": 263,
-  "convicted_total": 11355,
-  "unconvicted_male": 21771,
-  "unconvicted_female": 1491,
-  "unconvicted_total": 23262,
-  "total_male": 32863,
-  "total_female": 1754,
-  "total_total": 34617,
-  "convicted_release_male": 148,
-  "convicted_release_female": 2,
-  "convicted_release_total": 150,
-  "unconvicted_release_on_bail_male": 327,
-  "unconvicted_release_on_bail_female": 18,
-  "unconvicted_release_on_bail_total": 345
+  "date_str": "2026-12-06",
+  "convicted_male": 10892,
+  "convicted_female": 262,
+  "convicted_total": 11154,
+  "unconvicted_male": 21657,
+  "unconvicted_female": 1466,
+  "unconvicted_total": 23123,
+  "total_male": 32549,
+  "total_female": 1728,
+  "total_total": 34277,
+  "convicted_release_male": 79,
+  "convicted_release_female": 1,
+  "convicted_release_total": 80,
+  "unconvicted_release_on_bail_male": 9,
+  "unconvicted_release_on_bail_female": 0,
+  "unconvicted_release_on_bail_total": 9
 }
 ```
 
 ## Charts
 
-All charts below describe the prison population and releases recorded on **2026-12-03**.
+All charts below describe the prison population and releases recorded on **2026-12-06**.
 
 ### Population: Convicted vs Unconvicted
 
@@ -43,8 +43,8 @@ How the total prison population splits between people already **convicted** of a
 ```mermaid
 %%{init: {'themeVariables': {'pie1': '#E53935', 'pie2': '#FFB300'}}}%%
 pie showData title Population: Convicted vs Unconvicted
-    "Convicted" : 11355
-    "Unconvicted" : 23262
+    "Convicted" : 11154
+    "Unconvicted" : 23123
 ```
 
 ### Population: Male vs Female
@@ -54,8 +54,8 @@ The gender split across the entire prison population (convicted and unconvicted 
 ```mermaid
 %%{init: {'themeVariables': {'pie1': '#2196F3', 'pie2': '#EC407A'}}}%%
 pie showData title Population: Male vs Female
-    "Male" : 32863
-    "Female" : 1754
+    "Male" : 32549
+    "Female" : 1728
 ```
 
 ### Convicted Population by Gender
@@ -65,8 +65,8 @@ The gender split among **convicted** prisoners only.
 ```mermaid
 %%{init: {'themeVariables': {'pie1': '#2196F3', 'pie2': '#EC407A'}}}%%
 pie showData title Convicted Population by Gender
-    "Male" : 11092
-    "Female" : 263
+    "Male" : 10892
+    "Female" : 262
 ```
 
 ### Unconvicted Population by Gender
@@ -76,8 +76,8 @@ The gender split among **unconvicted** (remand) prisoners only.
 ```mermaid
 %%{init: {'themeVariables': {'pie1': '#2196F3', 'pie2': '#EC407A'}}}%%
 pie showData title Unconvicted Population by Gender
-    "Male" : 21771
-    "Female" : 1491
+    "Male" : 21657
+    "Female" : 1466
 ```
 
 ### Releases: Released vs Bail
@@ -87,8 +87,8 @@ Of the prisoners leaving custody on this day, how many were **released** after s
 ```mermaid
 %%{init: {'themeVariables': {'pie1': '#43A047', 'pie2': '#FFB74D'}}}%%
 pie showData title Releases: Released vs Bail
-    "Released (Convicted)" : 150
-    "Released on Bail (Unconvicted)" : 345
+    "Released (Convicted)" : 80
+    "Released on Bail (Unconvicted)" : 9
 ```
 
 ### Convicted Releases by Gender
@@ -98,8 +98,8 @@ The gender split among convicted prisoners **released** on this day.
 ```mermaid
 %%{init: {'themeVariables': {'pie1': '#2196F3', 'pie2': '#EC407A'}}}%%
 pie showData title Convicted Releases by Gender
-    "Male" : 148
-    "Female" : 2
+    "Male" : 79
+    "Female" : 1
 ```
 
 ### Bail Releases by Gender
@@ -109,12 +109,13 @@ The gender split among unconvicted prisoners **released on bail** on this day.
 ```mermaid
 %%{init: {'themeVariables': {'pie1': '#2196F3', 'pie2': '#EC407A'}}}%%
 pie showData title Bail Releases by Gender
-    "Male" : 327
-    "Female" : 18
+    "Male" : 9
+    "Female" : 0
 ```
 
 ## History
 
+- [2026-12-06](data/2026-12-06)
 - [2026-12-03](data/2026-12-03)
 - [2026-12-01](data/2026-12-01)
 - [2026-11-28](data/2026-11-28)
