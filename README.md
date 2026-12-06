@@ -1,7 +1,7 @@
 # lk_prisons
 
 ![Latest Data](https://img.shields.io/badge/latest_data-2026--12--03-green)
-![Last Checked](https://img.shields.io/badge/last_checked-2026--12--05-purple)
+![Last Checked](https://img.shields.io/badge/last_checked-2026--12--06-purple)
 
 Daily statistical snapshots of Sri Lankan prisons.
 
