@@ -1,0 +1,18 @@
+{
+  "date_str": "2026-12-11",
+  "convicted_male": 11226,
+  "convicted_female": 244,
+  "convicted_total": 11470,
+  "unconvicted_male": 20765,
+  "unconvicted_female": 1480,
+  "unconvicted_total": 22245,
+  "total_male": 31991,
+  "total_female": 1724,
+  "total_total": 33715,
+  "convicted_release_male": 118,
+  "convicted_release_female": 1,
+  "convicted_release_total": 119,
+  "unconvicted_release_on_bail_male": 387,
+  "unconvicted_release_on_bail_female": 24,
+  "unconvicted_release_on_bail_total": 411
+}
