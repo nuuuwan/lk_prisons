@@ -1,6 +1,6 @@
 # lk_prisons
 
-![Latest Data](https://img.shields.io/badge/latest_data-2026--12--16-green)
+![Latest Data](https://img.shields.io/badge/latest_data-2026--12--17-green)
 ![Last Checked](https://img.shields.io/badge/last_checked-2026--12--18-purple)
 
 Daily statistical snapshots of Sri Lankan prisons.
@@ -9,32 +9,32 @@ Daily statistical snapshots of Sri Lankan prisons.
 
 Data is scraped from the daily snapshot published by the Sri Lanka Department of Prisons at [http://prisons.gov.lk/web/en/statistics-information-en/](http://prisons.gov.lk/web/en/statistics-information-en/). The snapshot is embedded on that page as a published Google Slides presentation.
 
-## Latest Data (2026-12-16)
+## Latest Data (2026-12-17)
 
 ```json
 {
-  "date_str": "2026-12-16",
+  "date_str": "2026-12-17",
   "convicted_male": 11323,
   "convicted_female": 280,
   "convicted_total": 11603,
-  "unconvicted_male": 20762,
-  "unconvicted_female": 1432,
-  "unconvicted_total": 22194,
-  "total_male": 32085,
-  "total_female": 1712,
-  "total_total": 33797,
-  "convicted_release_male": 142,
-  "convicted_release_female": 4,
-  "convicted_release_total": 146,
-  "unconvicted_release_on_bail_male": 437,
-  "unconvicted_release_on_bail_female": 28,
-  "unconvicted_release_on_bail_total": 465
+  "unconvicted_male": 20623,
+  "unconvicted_female": 1393,
+  "unconvicted_total": 22016,
+  "total_male": 31946,
+  "total_female": 1673,
+  "total_total": 33619,
+  "convicted_release_male": 166,
+  "convicted_release_female": 0,
+  "convicted_release_total": 166,
+  "unconvicted_release_on_bail_male": 472,
+  "unconvicted_release_on_bail_female": 29,
+  "unconvicted_release_on_bail_total": 501
 }
 ```
 
 ## Charts
 
-All charts below describe the prison population and releases recorded on **2026-12-16**.
+All charts below describe the prison population and releases recorded on **2026-12-17**.
 
 ### Population: Convicted vs Unconvicted
 
@@ -44,7 +44,7 @@ How the total prison population splits between people already **convicted** of a
 %%{init: {'themeVariables': {'pie1': '#E53935', 'pie2': '#FFB300'}}}%%
 pie showData title Population: Convicted vs Unconvicted
     "Convicted" : 11603
-    "Unconvicted" : 22194
+    "Unconvicted" : 22016
 ```
 
 ### Population: Male vs Female
@@ -54,8 +54,8 @@ The gender split across the entire prison population (convicted and unconvicted 
 ```mermaid
 %%{init: {'themeVariables': {'pie1': '#2196F3', 'pie2': '#EC407A'}}}%%
 pie showData title Population: Male vs Female
-    "Male" : 32085
-    "Female" : 1712
+    "Male" : 31946
+    "Female" : 1673
 ```
 
 ### Convicted Population by Gender
@@ -76,8 +76,8 @@ The gender split among **unconvicted** (remand) prisoners only.
 ```mermaid
 %%{init: {'themeVariables': {'pie1': '#2196F3', 'pie2': '#EC407A'}}}%%
 pie showData title Unconvicted Population by Gender
-    "Male" : 20762
-    "Female" : 1432
+    "Male" : 20623
+    "Female" : 1393
 ```
 
 ### Releases: Released vs Bail
@@ -87,8 +87,8 @@ Of the prisoners leaving custody on this day, how many were **released** after s
 ```mermaid
 %%{init: {'themeVariables': {'pie1': '#43A047', 'pie2': '#FFB74D'}}}%%
 pie showData title Releases: Released vs Bail
-    "Released (Convicted)" : 146
-    "Released on Bail (Unconvicted)" : 465
+    "Released (Convicted)" : 166
+    "Released on Bail (Unconvicted)" : 501
 ```
 
 ### Convicted Releases by Gender
@@ -98,8 +98,8 @@ The gender split among convicted prisoners **released** on this day.
 ```mermaid
 %%{init: {'themeVariables': {'pie1': '#2196F3', 'pie2': '#EC407A'}}}%%
 pie showData title Convicted Releases by Gender
-    "Male" : 142
-    "Female" : 4
+    "Male" : 166
+    "Female" : 0
 ```
 
 ### Bail Releases by Gender
@@ -109,12 +109,13 @@ The gender split among unconvicted prisoners **released on bail** on this day.
 ```mermaid
 %%{init: {'themeVariables': {'pie1': '#2196F3', 'pie2': '#EC407A'}}}%%
 pie showData title Bail Releases by Gender
-    "Male" : 437
-    "Female" : 28
+    "Male" : 472
+    "Female" : 29
 ```
 
 ## History
 
+- [2026-12-17](data/2026-12-17)
 - [2026-12-16](data/2026-12-16)
 - [2026-12-12](data/2026-12-12)
 - [2026-12-11](data/2026-12-11)
